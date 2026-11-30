@@ -1,0 +1,1 @@
+pyinstaller appLite.py --noconfirm --onefile --icon=img/mesa_atendimento.ico

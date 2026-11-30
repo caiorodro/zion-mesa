@@ -1,0 +1,15 @@
+{
+    "CNPJ_EMITENTE": "00000000000000",
+    "AMBIENTE": "2",
+    "PATH_CERTIFICADO": "",
+    "VALIDADE_CERTIFICADO": "",
+    "SENHA_CERTIFICADO": "",
+    "IMPRESSORA": "EPSON TM-T20 Receipt",
+    "SERIE_NFCE": "1",
+    "SERIE_NFE": "1",
+    "UF_EMITENTE": 35,
+    "SIGLA_UF_EMITENTE": "SP",
+    "TOKEN_CSC": "000001",
+    "CSC": "SEU-CSC-AQUI",
+    "URL_ADM": "http://localhost:1174/"
+}

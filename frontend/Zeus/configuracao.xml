@@ -1,0 +1,104 @@
+﻿<ConfiguracaoApp>
+  <CfgServico>
+    <Certificado>
+      <TipoCertificado>A1Repositorio</TipoCertificado>
+      <!-- Get-ChildItem Cert:\CurrentUser\My | Where-Object { $_.Subject -match '00000000000000' } | Select-Object SerialNumber, @{Name='Validade'; Expression={$_.NotAfter.ToString('dd/MM/yyyy')}}-->
+      <Serial>SERIAL_DO_CERTIFICADO</Serial>
+      <Senha />
+      <CacheId />
+      <ManterDadosEmCache>true</ManterDadosEmCache>
+      <SignatureMethodSignedXml>http://www.w3.org/2000/09/xmldsig#rsa-sha1</SignatureMethodSignedXml>
+      <DigestMethodReference>http://www.w3.org/2000/09/xmldsig#sha1</DigestMethodReference>
+    </Certificado>
+    <TimeOut>9000</TimeOut>
+    <cUF>23</cUF>
+    <tpAmb>2</tpAmb>
+    <tpEmis>1</tpEmis>
+    <ModeloDocumento>65</ModeloDocumento>
+    <VersaoLayout>4.00</VersaoLayout>c
+    <DefineVersaoServicosAutomaticamente>true</DefineVersaoServicosAutomaticamente>
+    <VersaoRecepcaoEventoCceCancelamento>4.00</VersaoRecepcaoEventoCceCancelamento>
+    <VersaoRecepcaoEventoEpec>1.00</VersaoRecepcaoEventoEpec>
+    <VersaoRecepcaoEventoManifestacaoDestinatario>1.00</VersaoRecepcaoEventoManifestacaoDestinatario>
+    <VersaoNfeRecepcao>1.00</VersaoNfeRecepcao>
+    <VersaoNfeRetRecepcao>1.00</VersaoNfeRetRecepcao>
+    <VersaoNfeConsultaCadastro>2.00</VersaoNfeConsultaCadastro>
+    <VersaoNfeInutilizacao>4.00</VersaoNfeInutilizacao>
+    <VersaoNfeConsultaProtocolo>4.00</VersaoNfeConsultaProtocolo>
+    <VersaoNfeStatusServico>4.00</VersaoNfeStatusServico>
+    <VersaoNFeAutorizacao>4.00</VersaoNFeAutorizacao>
+    <VersaoNFeRetAutorizacao>4.00</VersaoNFeRetAutorizacao>
+    <VersaoNFeDistribuicaoDFe>1.00</VersaoNFeDistribuicaoDFe>
+    <VersaoNfeConsultaDest>1.00</VersaoNfeConsultaDest>
+    <VersaoNfeDownloadNF>3.10</VersaoNfeDownloadNF>
+    <VersaoNfceAministracaoCSC>1.00</VersaoNfceAministracaoCSC>
+    <!-- Informativo: Zeus/nfceZeus.py força Tls12 direto no código (a
+         SEFAZ exige TLS 1.2; Ssl3/Tls antigo é recusado pelo servidor). -->
+    <ProtocoloDeSeguranca>Tls12</ProtocoloDeSeguranca>
+    <DiretorioSchemas>Zeus\Schemas</DiretorioSchemas>
+    <SalvarXmlServicos>true</SalvarXmlServicos>
+    <DiretorioSalvarXml>Zeus\XMLs</DiretorioSalvarXml>
+    <ValidarCertificadoDoServidor>false</ValidarCertificadoDoServidor>
+    <RemoverAcentos>false</RemoverAcentos>
+  </CfgServico>
+  <Emitente>
+    <CNPJ>00000000000000</CNPJ>
+    <xNome>RAZAO SOCIAL DO EMITENTE</xNome>
+    <xFant>NOME FANTASIA</xFant>
+    <IE>ISENTO</IE>
+    <CRT>1</CRT>
+  </Emitente>
+  <EnderecoEmitente>
+    <xLgr>RUA EXEMPLO</xLgr>
+    <nro>5</nro>
+    <xCpl></xCpl>
+    <xBairro>CENTRO</xBairro>
+    <cMun>3550308</cMun>
+    <xMun>SAO PAULO</xMun>
+    <UF>CE</UF>
+    <CEP>01001000</CEP>
+    <fone>1199999999</fone>
+  </EnderecoEmitente>
+  <ConfiguracaoEmail>
+    <Email>email@dominio.com</Email>
+    <Senha>senha</Senha>
+    <Assunto>Envio de NFE</Assunto>
+    <Mensagem>
+      &lt;html&gt;
+      &lt;h1&gt;Nota Fiscal Eletrônica&lt;/h1&gt;
+      &lt;h2&gt;Prezado Cliente,&lt;/h2&gt;
+      &lt;p&gt;Segue anexo a Nota Fiscal eletrônica (xml e pdf), conforme pedido número 1234.&lt;/p&gt;
+      &lt;p&gt;
+      &lt;b&gt;Chave de acesso:&lt;/b&gt; 0123 4567 8901 2345 6789 0123 4567 8901 2345 6789 0123
+      &lt;br&gt;&lt;b&gt;Número:&lt;/b&gt; 000123456
+      &lt;br&gt;&lt;b&gt;Valor Total:&lt;/b&gt; 1.234,56
+      &lt;/p&gt;
+      &lt;p&gt;Consulte a autencidade de sua NFe acessando &lt;a href="http://www.nfe.fazenda.gov.br/portal/consulta.aspx?tipoConsulta=completa&amp;tipoConteudo=XbSeqxE8pl8="&gt;Consulta NFe Completa&lt;/a&gt; &lt;/p&gt;
+      ZEUS Automação
+      &lt;/html&gt;
+    </Mensagem>
+    <ServidorSmtp>smtp.gmail.com</ServidorSmtp>
+    <Porta>587</Porta>
+    <Ssl>true</Ssl>
+    <MensagemEmHtml>true</MensagemEmHtml>
+    <Timeout>100000</Timeout>
+    <Assincrono>true</Assincrono>
+  </ConfiguracaoEmail>
+  <ConfiguracaoCsc>
+    <CIdToken>000001</CIdToken>
+    <Csc>SEU-CSC-AQUI</Csc>
+  </ConfiguracaoCsc>
+  <ConfiguracaoDanfeNfce>
+    <DocumentoCancelado>false</DocumentoCancelado>
+    <DetalheVendaNormal>UmaLinha</DetalheVendaNormal>
+    <DetalheVendaContigencia>UmaLinha</DetalheVendaContigencia>
+    <ImprimeDescontoItem>false</ImprimeDescontoItem>
+    <ImprimeFoneEmitente>false</ImprimeFoneEmitente>
+    <MargemEsquerda>4.5</MargemEsquerda>
+    <MargemDireita>4.5</MargemDireita>
+    <ModoImpressao>MultiplasPaginas</ModoImpressao>
+    <NfceLayoutQrCode>Abaixo</NfceLayoutQrCode>
+    <VersaoQrCode>QrCodeVersao1</VersaoQrCode>
+    <SegundaViaContingencia>true</SegundaViaContingencia>
+  </ConfiguracaoDanfeNfce>
+</ConfiguracaoApp>

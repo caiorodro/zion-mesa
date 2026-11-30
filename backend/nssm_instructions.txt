@@ -1,0 +1,4 @@
+nssm.exe install ZionMesa "C:\Users\zionp\AppData\Local\Programs\Python\Python310\python.exe" "C:\Projetos\Zion_Mesa_Nativo_V2\backend\main.py"
+nssm.exe set ZionMesa AppDirectory C:\Projetos\Zion_Mesa_Nativo_V2\backend
+nssm.exe set ZionMesa Description Service for Zion Mesa
+nssm.exe start ZionMesa

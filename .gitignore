@@ -1,0 +1,31 @@
+# Python / build
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+.pytest_cache/
+
+# logs e saídas geradas
+*.log
+log/*.txt
+saida/
+frontend/pdf/*.pdf
+frontend/pdf/*.html
+backend/pdf/*.pdf
+backend/pdf/*.html
+frontend/Zeus/XMLs/
+app_garcom/data/*.json
+
+# segredos e certificados
+.env
+*.pfx
+*.p12
+*.pem
+*.key
+
+# binários de terceiros (baixar à parte)
+*.exe
+*.dll
+*.db
