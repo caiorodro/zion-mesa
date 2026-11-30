@@ -45,6 +45,13 @@ Configurações locais ficam em `frontend/cfg/` (`prefServer.json`, `superTEF.js
 
 > As DLLs da biblioteca Zeus DFe e o emulador SuperTEF não estão no repositório. Obtenha-os nos projetos de origem e coloque-os em `frontend/Zeus/lib/` e `superTEF/emulador/`.
 
+## Como foi construído
+
+Projeto desenvolvido por um Forward Deployed Engineer: requisitos levantados direto na operação dos clientes e software entregue em produção. A engenharia usa IA de forma intensiva, com **Claude / Claude Code** como par de programação em arquitetura, implementação, revisão, migrações e scripts de deploy.
+
 ## Autor
 
-**Caio Rodrigues** · [github.com/caiorodro](https://github.com/caiorodro)
+**Caio Rodrigues**, Forward Deployed Engineer · Python · IA aplicada
+
+Disponível para **projetos freelance**: sistemas sob medida, integrações fiscais (NFC-e/NFS-e), pagamentos e automação com IA.
+[GitHub](https://github.com/caiorodro) · [LinkedIn](https://www.linkedin.com/in/caio-rodrigues-300a8414/)
